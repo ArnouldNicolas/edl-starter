@@ -119,8 +119,7 @@ app.add_middleware(
 async def root(db: Session = Depends(get_db)):
     """API root endpoint."""
     return {
-        "message": "Welcome to TaskFlow API",
-        "version": "1.0.0",
+        "message": "Welcome to TaskFlow API - déployé automatiquement !",        "version": "1.0.0",
         "docs": "/docs"
     }
 
